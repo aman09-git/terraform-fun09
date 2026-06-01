@@ -1,0 +1,7 @@
+secops-key.pem
+data.txt
+userdata.sh
+cover.txt
+terraform.tfstate
+terraform.tfstate.backup
+.terraform
