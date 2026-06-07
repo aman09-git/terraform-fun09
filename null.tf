@@ -28,7 +28,7 @@ resource "null_resource" "cluster" {
     connection {
       type        = "ssh"
       user        = "ubuntu"
-      private_key = file("secops-key.pem")
+      private_key = file("terraform.pem")
       host        = element(aws_instance.public-server.*.public_ip, count.index)
     }
   }
